@@ -764,25 +764,9 @@
     <display-name>90210</display-name>
     <icon src="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png" />
   </channel>
-  <channel id="OPA.cr@SD">
-    <display-name>¡OPA! (720p)</display-name>
-    <icon src="https://i.imgur.com/300c1ZH.png" />
-  </channel>
-  <channel id="VivaLatino.ua@SD">
-    <display-name>¡Viva Latino! (1080p)</display-name>
-    <icon src="https://i.imgur.com/KRakHAq.png" />
-  </channel>
   <channel id="AndTV.in@International">
     <display-name>&TV International (1080p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" />
-  </channel>
-  <channel id="PlusMaisUm.br@HD">
-    <display-name>+MaisUm (720p)</display-name>
-    <icon src="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" />
-  </channel>
-  <channel id="PlusTV.by@SD">
-    <display-name>+TV (576p) [Geo-blocked]</display-name>
-    <icon src="https://static.tildacdn.biz/tild6366-6336-4230-b562-656138633562/___TV-___188-76.webp" />
   </channel>
   <channel id="black.ru@SD">
     <display-name>.black (576p)</display-name>
@@ -803,6 +787,22 @@
   <channel id="24.sk@SD">
     <display-name>:24 (1080p)</display-name>
     <icon src="https://i.imgur.com/tTCuczU.png" />
+  </channel>
+  <channel id="OPA.cr@SD">
+    <display-name>¡OPA! (720p)</display-name>
+    <icon src="https://i.imgur.com/300c1ZH.png" />
+  </channel>
+  <channel id="VivaLatino.ua@SD">
+    <display-name>¡Viva Latino! (1080p)</display-name>
+    <icon src="https://i.imgur.com/KRakHAq.png" />
+  </channel>
+  <channel id="PlusMaisUm.br@HD">
+    <display-name>+MaisUm (720p)</display-name>
+    <icon src="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" />
+  </channel>
+  <channel id="PlusTV.by@SD">
+    <display-name>+TV (576p) [Geo-blocked]</display-name>
+    <icon src="https://static.tildacdn.biz/tild6366-6336-4230-b562-656138633562/___TV-___188-76.webp" />
   </channel>
   <channel id="A1.ru@SD">
     <display-name>A1 (576p)</display-name>
@@ -1129,15 +1129,15 @@
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" />
   </channel>
   <channel id="ABCNewsLive3.us@SD">
-    <display-name>ABC News Live 3 (720p)</display-name>
+    <display-name>ABC News Live 3 (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" />
   </channel>
   <channel id="ABCNewsLive4.us@SD">
-    <display-name>ABC News Live 4 (720p)</display-name>
+    <display-name>ABC News Live 4 (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" />
   </channel>
   <channel id="ABCNewsLive5.us@SD">
-    <display-name>ABC News Live 5 (720p)</display-name>
+    <display-name>ABC News Live 5 (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" />
   </channel>
   <channel id="ABCNewsLive6.us@SD">
@@ -2120,6 +2120,10 @@
     <display-name>Alb UK TV (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/TMg4Kxi.png" />
   </channel>
+  <channel id="AlbaCarolinaTV.ro@SD">
+    <display-name>Alba Carolina TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/RyOsV0g.png" />
+  </channel>
   <channel id="AlbKanaleMusicTV.al@HD">
     <display-name>AlbKanale Music TV HD (1080p)</display-name>
     <icon src="https://i.imgur.com/JdKxscs.png" />
@@ -2600,10 +2604,6 @@
     <display-name>Amman TV (720p)</display-name>
     <icon src="https://i.imgur.com/5l7kw0b.png" />
   </channel>
-  <channel id="AMNTV.in@SD">
-    <display-name>AMN TV (576p)</display-name>
-    <icon src="https://amntv.in/wp-content/uploads/2025/04/amntv-logo.png" />
-  </channel>
   <channel id="AmouYazidTV.dz@SD">
     <display-name>Amou Yazid TV (576p)</display-name>
     <icon src="https://i.imgur.com/L8UPGPC.png" />
@@ -2675,10 +2675,6 @@
   <channel id="AnandaTV.bd@SD">
     <display-name>Ananda TV (720p)</display-name>
     <icon src="https://i.imgur.com/jkbo7Qe.png" />
-  </channel>
-  <channel id="AnandpurLive.in@HD">
-    <display-name>Anandpur Live (720p)</display-name>
-    <icon src="https://papaji.freetvindia.com/media/Anandpur_Live.png" />
   </channel>
   <channel id="ANBNews.in@SD">
     <display-name>ANB News (1080p)</display-name>
@@ -2903,10 +2899,6 @@
   <channel id="ANT1Cyprus.cy@SD">
     <display-name>ANT1 Cyprus (1080p)</display-name>
     <icon src="https://i.imgur.com/2KAObBt.png" />
-  </channel>
-  <channel id="ANT1Satellite.gr@SD">
-    <display-name>ANT1 Satellite</display-name>
-    <icon src="https://i.imgur.com/ayJ2ABV.png" />
   </channel>
   <channel id="AntaresTelevision.pe@SD">
     <display-name>Antares Television</display-name>
@@ -3176,6 +3168,10 @@
     <display-name>ARDB TV (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/yOncWla.png" />
   </channel>
+  <channel id="ArdealTV.ro@SD">
+    <display-name>Ardeal TV</display-name>
+    <icon src="https://i.imgur.com/5XwtFKd.png" />
+  </channel>
   <channel id="AreWeThereYet.us@SD">
     <display-name>Are We There Yet? (1080p)</display-name>
     <icon src="https://i.imgur.com/3BJQiHP.png" />
@@ -3329,16 +3325,12 @@
     <icon src="https://i.imgur.com/DBpVeb0.png" />
   </channel>
   <channel id="ART.gr@SD">
-    <display-name>ART (Greece) (1080p)</display-name>
+    <display-name>ART (Greece) (480p)</display-name>
     <icon src="https://i.imgur.com/mNeLu04.png" />
   </channel>
   <channel id="ART.ru@SD">
     <display-name>ART (Russia) (576p)</display-name>
     <icon src="https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp" />
-  </channel>
-  <channel id="ARTTV.gr@SD">
-    <display-name>ART TV</display-name>
-    <icon src="https://i.imgur.com/8uS0sib.png" />
   </channel>
   <channel id="Arte1.br@SD">
     <display-name>Arte 1 (720p)</display-name>
@@ -3435,10 +3427,6 @@
   <channel id="AshiilTV.id@SD">
     <display-name>Ashiil TV (480p)</display-name>
     <icon src="https://i.imgur.com/bTktkcr.png" />
-  </channel>
-  <channel id="AshwaveegaNews24x7.in@SD">
-    <display-name>Ashwaveega News 24x7 (720p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Ashwaveega_News_24x7.png" />
   </channel>
   <channel id="AsiesmiPuebloTV.bo@SD">
     <display-name>Asi es mi Pueblo TV (720p)</display-name>
@@ -3631,10 +3619,6 @@
   <channel id="ATNMusic.bd@SD">
     <display-name>ATN Music (360p)</display-name>
     <icon src="https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681" />
-  </channel>
-  <channel id="ATNSamachar.in@SD">
-    <display-name>ATN Samachar (1080p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/ATN_Samachar.png" />
   </channel>
   <channel id="AtomicAcademyTV.ro@SD">
     <display-name>Atomic Academy TV (480p)</display-name>
@@ -4896,6 +4880,10 @@
     <display-name>Beijing Satellite TV HD (1080p)</display-name>
     <icon src="https://i.imgur.com/vsktAez.png" />
   </channel>
+  <channel id="beINSports1.qa@France">
+    <display-name>beIN Sports 1 France (720p)</display-name>
+    <icon src="https://i.imgur.com/Vtk2cGI.png" />
+  </channel>
   <channel id="beINSports1Turk.tr@SD">
     <display-name>beIN Sports 1 Turk (1080p)</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" />
@@ -5239,10 +5227,6 @@
   <channel id="BhagyamTV.in@SD">
     <display-name>Bhagyam TV (1080p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png" />
-  </channel>
-  <channel id="BhakthiSiri.in@SD">
-    <display-name>Bhakthi Siri (576p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/channel/f6da6ddbbd4e157e54904f34196118e7.png" />
   </channel>
   <channel id="BhakthiTV.in@SD">
     <display-name>Bhakthi TV (720p)</display-name>
@@ -5997,7 +5981,7 @@
     <icon src="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" />
   </channel>
   <channel id="BRKNews.in@SD">
-    <display-name>BRK News (720p)</display-name>
+    <display-name>BRK News (576p)</display-name>
     <icon src="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png" />
   </channel>
   <channel id="BroadCity.se@SE">
@@ -8224,10 +8208,6 @@
     <display-name>CCTN 47 (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/IFpAmvW.png" />
   </channel>
-  <channel id="CCTVKunnamkulam.in@SD">
-    <display-name>CCTV Kunnamkulam (720p)</display-name>
-    <icon src="https://i.ibb.co/ndPywxZ/cctv-logo.jpg" />
-  </channel>
   <channel id="CCTVPlus1.cn@SD">
     <display-name>CCTV+ 1 (600p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/U8d4Is6.png" />
@@ -9844,6 +9824,10 @@
     <display-name>CNN Turk (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" />
   </channel>
+  <channel id="CNNj.jp@SD">
+    <display-name>CNNj (1080p)</display-name>
+    <icon src="https://i.imgur.com/Ft6wEdO.png" />
+  </channel>
   <channel id="CNTMasTV.do@HD">
     <display-name>CNT Mas TV (720p) [Not 24/7]</display-name>
     <icon src="https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg" />
@@ -9892,21 +9876,9 @@
     <display-name>Colors (576p)</display-name>
     <icon src="https://i.imgur.com/M8uCJ0D.png" />
   </channel>
-  <channel id="ColorsBangla.in@SD">
-    <display-name>Colors Bangla (1080p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png" />
-  </channel>
   <channel id="ColorsCineplex.in@SD">
     <display-name>Colors Cineplex (576p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png" />
-  </channel>
-  <channel id="ColorsCineplexBollywood.in@SD">
-    <display-name>Colors Cineplex Bollywood (576p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_BOLLYWOOD/images/LOGO_HD/image.png" />
-  </channel>
-  <channel id="ColorsCineplexSuperhits.in@SD">
-    <display-name>Colors Cineplex Superhits (576p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS/images/LOGO_HD/image.png" />
   </channel>
   <channel id="ColorsGujarati.in@SD">
     <display-name>Colors Gujarati (396p)</display-name>
@@ -9923,10 +9895,6 @@
   <channel id="ColorsMENA.in@HD">
     <display-name>Colors MENA HD (720p)</display-name>
     <icon src="https://i.imgur.com/LjNFTdC.png" />
-  </channel>
-  <channel id="ColorsRishtey.in@SD">
-    <display-name>Colors Rishtey (576p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_RISHTEY/images/LOGO_HD/LOGO_HD_image.png" />
   </channel>
   <channel id="ColorsRishteyAmericas.in@SD">
     <display-name>Colors Rishtey Americas (396p)</display-name>
@@ -10352,8 +10320,12 @@
     <display-name>Crime 360 (1080p)</display-name>
     <icon src="https://i.imgur.com/IjtaG1m.png" />
   </channel>
+  <channel id="CrimePlusInvestigation.ro@SD">
+    <display-name>Crime + Investigation (Romania)</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256" />
+  </channel>
   <channel id="CrimePlusInvestigation.us@SD">
-    <display-name>Crime + Investigation (720p)</display-name>
+    <display-name>Crime + Investigation (United States) (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" />
   </channel>
   <channel id="CrimePlusInvestigationAsia.sg@SD">
@@ -10573,7 +10545,7 @@
     <icon src="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" />
   </channel>
   <channel id="Cubavision.cu@SD">
-    <display-name>Cubavision (1080p)</display-name>
+    <display-name>Cubavision (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/ki9ipMU.png" />
   </channel>
   <channel id="CubavisionInternacional.cu@SD">
@@ -11029,7 +11001,7 @@
     <icon src="https://i.postimg.cc/BZjmjJJs/DD-Malayalam.png" />
   </channel>
   <channel id="DDManipur.in@SD">
-    <display-name>DD Manipur (576p)</display-name>
+    <display-name>DD Manipur (504p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_IMPHAL/images/LOGO_HD/image.png" />
   </channel>
   <channel id="DDMeghalaya.in@SD">
@@ -11041,7 +11013,7 @@
     <icon src="https://i.imgur.com/I5zT1DG.png" />
   </channel>
   <channel id="DDNagaland.in@SD">
-    <display-name>DD Nagaland (576p)</display-name>
+    <display-name>DD Nagaland (504p)</display-name>
     <icon src="https://i.imgur.com/HUL4aF6.png" />
   </channel>
   <channel id="DDNational.in@SD">
@@ -11097,7 +11069,7 @@
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png" />
   </channel>
   <channel id="DDTripura.in@SD">
-    <display-name>DD Tripura (576p)</display-name>
+    <display-name>DD Tripura (504p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TRIPURA/images/LOGO_HD/image.png" />
   </channel>
   <channel id="DDUrdu.in@SD">
@@ -11396,10 +11368,6 @@
     <display-name>Dharsan TV (720p)</display-name>
     <icon src="https://play-lh.googleusercontent.com/brn76ZzRlqS8ylZVVcc5ZFWcqUp36iJ82WyzwiQ8-Nqi_8pIZZ_gsMCXNn6YiLhOEQ" />
   </channel>
-  <channel id="DHE.us@SD">
-    <display-name>DHE (1080p)</display-name>
-    <icon src="https://i.imgur.com/nsttoEa.png" />
-  </channel>
   <channel id="DheeranTV.in@SD">
     <display-name>Dheeran TV (576p)</display-name>
     <icon src="https://i.imgur.com/jSedjXf.png" />
@@ -11451,6 +11419,10 @@
   <channel id="DiemaFamily.bg@SD">
     <display-name>Diema Family</display-name>
     <icon src="https://i.imgur.com/SgNVY4d.png" />
+  </channel>
+  <channel id="DiemaSport.bg@SD">
+    <display-name>Diema Sport (1080p)</display-name>
+    <icon src="https://i.imgur.com/NFsWTVp.png" />
   </channel>
   <channel id="DienBienTV.vn@SD">
     <display-name>Dien Bien TV (1080p)</display-name>
@@ -11527,10 +11499,6 @@
   <channel id="DIM.ua@SD">
     <display-name>DIM (576p)</display-name>
     <icon src="https://i.imgur.com/3cjaXIF.png" />
-  </channel>
-  <channel id="DionTV.gr@SD">
-    <display-name>Dion TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/13MverN.png" />
   </channel>
   <channel id="DiosTeVe.hn@SD">
     <display-name>Dios Te Ve (720p)</display-name>
@@ -13136,6 +13104,10 @@
     <display-name>EPlanet TV</display-name>
     <icon src="" />
   </channel>
+  <channel id="EpsilonTV.gr@SD">
+    <display-name>Epsilon TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/ZiiPNf6.png" />
+  </channel>
   <channel id="eQtv.ua@Russian">
     <display-name>eQtv</display-name>
     <icon src="https://tv.equalit.ie/wp-content/uploads/2024/12/cropped-logo.png" />
@@ -13156,10 +13128,6 @@
     <display-name>ERi-TV 1 (576p)</display-name>
     <icon src="https://i.imgur.com/bTR0Huw.png" />
   </channel>
-  <channel id="ERT3.gr@SD">
-    <display-name>ERT3 (1080p)</display-name>
-    <icon src="https://i.imgur.com/f2l9bDR.png" />
-  </channel>
   <channel id="ERTCosmos.gr@SD">
     <display-name>ERT Cosmos (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png" />
@@ -13167,6 +13135,10 @@
   <channel id="ERTCosmosCyprus.cy@HD">
     <display-name>ERT Cosmos Cyprus (1080p)</display-name>
     <icon src="https://www.ert.gr/wp-content/uploads/2026/05/ert-cosmos-cyprus.svg" />
+  </channel>
+  <channel id="ERTKids.gr@HD">
+    <display-name>ERT Kids (1080p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/XkSR66q.png" />
   </channel>
   <channel id="ERTNews.gr@HD">
     <display-name>ERT News HD (1080p)</display-name>
@@ -13569,7 +13541,7 @@
     <icon src="https://i.imgur.com/lF0iofX.png" />
   </channel>
   <channel id="EuroTV.gr@SD">
-    <display-name>Euro TV (Greece) (432p)</display-name>
+    <display-name>Euro TV (Greece) (480p)</display-name>
     <icon src="https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png" />
   </channel>
   <channel id="EuroTV.it@SD">
@@ -14686,6 +14658,10 @@
   </channel>
   <channel id="FoodNetwork.it@SD">
     <display-name>Food Network (Italy) (1080p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" />
+  </channel>
+  <channel id="FoodNetwork.ro@SD">
+    <display-name>Food Network (Romania) (576i)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" />
   </channel>
   <channel id="FoodNetwork.ru@SD">
@@ -15996,6 +15972,10 @@
     <display-name>Gordon Ramsay's Hell's Kitchen</display-name>
     <icon src="https://i.imgur.com/WgN4T18.png" />
   </channel>
+  <channel id="GorjTV.ro@SD">
+    <display-name>Gorj TV (720p)</display-name>
+    <icon src="https://gorjtv.ro/wp-content/uploads/2017/05/logo-site-gorjtv.png" />
+  </channel>
   <channel id="Gorodskoytelekanal.ru@SD">
     <display-name>Gorodskoy telekanal (720p)</display-name>
     <icon src="https://i.imgur.com/zMNJfoV.png" />
@@ -16485,7 +16465,7 @@
     <icon src="https://i.imgur.com/NX3vvAX.png" />
   </channel>
   <channel id="HarvestTV.in@SD">
-    <display-name>Harvest TV (1080p)</display-name>
+    <display-name>Harvest TV (720p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7/images/LOGO_HD/image.png" />
   </channel>
   <channel id="HarvestTVKeralam.in@SD">
@@ -16821,7 +16801,7 @@
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HINDI_KHABAR/images/LOGO_HD/image.png" />
   </channel>
   <channel id="HinduDharmam.in@SD">
-    <display-name>Hindu Dharmam (1080p)</display-name>
+    <display-name>Hindu Dharmam (576p)</display-name>
     <icon src="https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540" />
   </channel>
   <channel id="HirTV.hu@SD">
@@ -17039,6 +17019,10 @@
   <channel id="HLDRDTV.kr@SD">
     <display-name>HLDR-DTV (540p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/zVunmpQ.png" />
+  </channel>
+  <channel id="HlektraTV.gr@SD">
+    <display-name>Hlektra TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/sbgWQEo.jpg" />
   </channel>
   <channel id="HLKJDTV.kr@SD">
     <display-name>HLKJ-DTV (720p) [Not 24/7]</display-name>
@@ -17273,7 +17257,7 @@
     <icon src="https://i.imgur.com/VYorU1L.png" />
   </channel>
   <channel id="HosannaTV.in@Hindi">
-    <display-name>Hosanna TV Hindi (720p)</display-name>
+    <display-name>Hosanna TV Hindi</display-name>
     <icon src="https://i.imgur.com/VYorU1L.png" />
   </channel>
   <channel id="HosannaVision.pa@SD">
@@ -18389,7 +18373,7 @@
     <icon src="https://i.imgur.com/qzApokm.png" />
   </channel>
   <channel id="IshwarBhaktiTV.in@SD">
-    <display-name>Ishwar Bhakti TV (720p)</display-name>
+    <display-name>Ishwar Bhakti TV (576p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png" />
   </channel>
   <channel id="IsiboTV.rw@SD">
@@ -18605,7 +18589,7 @@
     <icon src="https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540" />
   </channel>
   <channel id="JantaTV.in@SD">
-    <display-name>Janta TV (1080p)</display-name>
+    <display-name>Janta TV (576p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png" />
   </channel>
   <channel id="JantantraTV.in@SD">
@@ -19112,6 +19096,10 @@
     <display-name>K-TV (720p)</display-name>
     <icon src="https://i.imgur.com/RYbR4Sf.png" />
   </channel>
+  <channel id="KabackTV.gn@SD">
+    <display-name>Kaback TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/oIe98p4.png" />
+  </channel>
   <channel id="Kabaddi24x7.in@SD">
     <display-name>Kabaddi 24x7 (720p)</display-name>
     <icon src="https://papaji.freetvindia.com/media/kabaddi_24x7.png" />
@@ -19211,6 +19199,10 @@
   <channel id="KanakNews.in@SD">
     <display-name>Kanak News (576p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KANAK_NEWS/images/LOGO_HD/image.png" />
+  </channel>
+  <channel id="Kanal0.bg@SD">
+    <display-name>Kanal 0</display-name>
+    <icon src="https://i.imgur.com/mycxET5.jpg" />
   </channel>
   <channel id="Kanal3.tr@SD">
     <display-name>Kanal 3 (1080p) [Not 24/7]</display-name>
@@ -19388,10 +19380,6 @@
     <display-name>Kartoon Channel! (1080p)</display-name>
     <icon src="https://i.imgur.com/1luzP3T.png" />
   </channel>
-  <channel id="KasargodVision.in@SD">
-    <display-name>Kasargod Vision (576p)</display-name>
-    <icon src="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg" />
-  </channel>
   <channel id="KashishNews.in@SD">
     <display-name>Kashish News (576p)</display-name>
     <icon src="https://i.imgur.com/qfINs2r.png" />
@@ -19452,6 +19440,10 @@
     <display-name>KBRI-8 (720p)</display-name>
     <icon src="https://i.imgur.com/r8lLsyh.png" />
   </channel>
+  <channel id="KBSTV.ug@SD">
+    <display-name>KBS TV (1080p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/yOBbuCg.png" />
+  </channel>
   <channel id="KBSWorld.kr@SD">
     <display-name>KBS World (720p)</display-name>
     <icon src="https://i.imgur.com/7DqgELX.png" />
@@ -19471,10 +19463,6 @@
   <channel id="KCHTV.ec@SD">
     <display-name>KCHTV (1080p)</display-name>
     <icon src="https://i.imgur.com/CwQmZm7.jpeg" />
-  </channel>
-  <channel id="KCLTV.in@SD">
-    <display-name>KCL TV (720p)</display-name>
-    <icon src="https://i.imgur.com/bkp9dIm.png" />
   </channel>
   <channel id="KCM.sg@India">
     <display-name>KCM India (1080p) [Geo-blocked]</display-name>
@@ -21000,6 +20988,10 @@
     <display-name>Liv (720p)</display-name>
     <icon src="https://i.imgur.com/k6NsXBj.png" />
   </channel>
+  <channel id="Live7TV.bg@SD">
+    <display-name>Live 7 TV (720p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/1VIWMNy.png" />
+  </channel>
   <channel id="Live99FM.bq@SD">
     <display-name>Live99FM (1080p)</display-name>
     <icon src="https://i.imgur.com/U43UrQT.png" />
@@ -21191,6 +21183,10 @@
   <channel id="LosSantosTV.cr@SD">
     <display-name>Los Santos TV (1080i)</display-name>
     <icon src="https://lossantostv.com/logolstv.png" />
+  </channel>
+  <channel id="LostCartoonTreasures.us@SD">
+    <display-name>Lost Cartoon Treasures (480p)</display-name>
+    <icon src="https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg" />
   </channel>
   <channel id="LotPlusTV.pe@SD">
     <display-name>LotPlus TV (720p)</display-name>
@@ -22516,6 +22512,10 @@
     <display-name>Mega Ficcion (1080p)</display-name>
     <icon src="https://i.imgur.com/aQdhJie.png" />
   </channel>
+  <channel id="MegaNews.gr@HD">
+    <display-name>Mega News (720p)</display-name>
+    <icon src="https://i.imgur.com/Z3k7iA0.png" />
+  </channel>
   <channel id="MegaTV.py@SD">
     <display-name>Mega TV (Paraguay) (1080p)</display-name>
     <icon src="https://i.imgur.com/CaA7l86.png" />
@@ -23643,10 +23643,6 @@
   <channel id="MTV.in@SD">
     <display-name>MTV (India) (396p)</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449" />
-  </channel>
-  <channel id="MTV.in@HD">
-    <display-name>MTV (India) HD (396p)</display-name>
-    <icon src="https://static.wikia.nocookie.net/logopedia/images/d/d0/MTV_India_HD_2022_II.svg/revision/latest?cb=20220404071038" />
   </channel>
   <channel id="MTV.in@International">
     <display-name>MTV (India) International (576p)</display-name>
@@ -24964,10 +24960,6 @@
     <display-name>Netalkole TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/SdVrpzY.png" />
   </channel>
-  <channel id="NetmaxTV.gr@SD">
-    <display-name>Netmax TV (720p)</display-name>
-    <icon src="https://i.imgur.com/dLvRD4k.png" />
-  </channel>
   <channel id="Network10.in@SD">
     <display-name>Network 10 (720p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Network_10.png" />
@@ -25179,10 +25171,6 @@
   <channel id="News24World.au@SD">
     <display-name>News24 World</display-name>
     <icon src="https://i.imgur.com/mzc1nJS.png" />
-  </channel>
-  <channel id="NewsAdda.in@SD">
-    <display-name>News Adda (720p)</display-name>
-    <icon src="https://yt3.googleusercontent.com/P0cbg1fLI_EaEjNvXmZFVY12temn0DLW9Ii-8WUHuYlqFVpzGJBI_ITGHdHRmdmpeJSIpjrmPKw=s900-c-k-c0x00ffffff-no-rj" />
   </channel>
   <channel id="NewsCapitalGujarat.in@SD">
     <display-name>News Capital Gujarat (1080p)</display-name>
@@ -25789,16 +25777,12 @@
     <icon src="https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png" />
   </channel>
   <channel id="NKTVBangla.in@SD">
-    <display-name>NK TV Bangla (1080p)</display-name>
+    <display-name>NK TV Bangla (576p)</display-name>
     <icon src="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" />
   </channel>
   <channel id="NKRTVKannada.in@SD">
     <display-name>NKR TV Kannada (1080p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" />
-  </channel>
-  <channel id="NMMediaChannelHD.in@SD">
-    <display-name>NM Media Channel HD (1080p)</display-name>
-    <icon src="https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB" />
   </channel>
   <channel id="NMBTV.us@SD">
     <display-name>NMBTV (720p)</display-name>
@@ -27127,6 +27111,10 @@
   <channel id="OPENRotterdamTV.nl@SD">
     <display-name>OPEN Rotterdam TV (480p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/nWahRAb.png" />
+  </channel>
+  <channel id="OpenTV.gr@HD">
+    <display-name>Open TV HD (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png" />
   </channel>
   <channel id="Opinionsur.cl@SD">
     <display-name>Opinionsur (720p)</display-name>
@@ -30516,10 +30504,6 @@
     <display-name>Punjab Plus (1080p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Punjab_Plus.png" />
   </channel>
-  <channel id="PunjabiBeatsHD.in@HD">
-    <display-name>Punjabi Beats HD (576p)</display-name>
-    <icon src="https://i.imgur.com/1Za9gNQ.jpg" />
-  </channel>
   <channel id="PunjabiHits.in@SD">
     <display-name>Punjabi Hits (1080p)</display-name>
     <icon src="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540" />
@@ -33869,7 +33853,7 @@
     <icon src="https://i.imgur.com/799WMit.png" />
   </channel>
   <channel id="SadhnaPlusNews.in@SD">
-    <display-name>Sadhna Plus News (720p)</display-name>
+    <display-name>Sadhna Plus News (576p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png" />
   </channel>
   <channel id="SadhnaTV.in@SD">
@@ -33919,6 +33903,10 @@
   <channel id="SalaamTV.in@SD">
     <display-name>Salaam TV (720p)</display-name>
     <icon src="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540" />
+  </channel>
+  <channel id="SalajeanulINFO.ro@SD">
+    <display-name>Salajeanul INFO (720p)</display-name>
+    <icon src="https://i.imgur.com/IoSqOH7.png" />
   </channel>
   <channel id="SalamTV.id@SD">
     <display-name>Salam TV (720p)</display-name>
@@ -34124,10 +34112,6 @@
     <display-name>Sankt-Peterburg HD (720p)</display-name>
     <icon src="https://i.imgur.com/9At4oG7.png" />
   </channel>
-  <channel id="SansadTV1.in@SD">
-    <display-name>Sansad TV 1 (1080p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png" />
-  </channel>
   <channel id="SansadTV1.in@HD">
     <display-name>Sansad TV 1 HD (1080p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png" />
@@ -34151,10 +34135,6 @@
   <channel id="SanskarUSA.in@SD">
     <display-name>Sanskar USA (1080p)</display-name>
     <icon src="https://i.imgur.com/5WBWruX.png" />
-  </channel>
-  <channel id="SanskarWebTV.in@SD">
-    <display-name>Sanskar Web TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/mu2B6hw.png" />
   </channel>
   <channel id="SantaCeciliaTV.br@SD">
     <display-name>Santa Cecilia TV (1080p)</display-name>
@@ -34247,10 +34227,6 @@
   <channel id="SatsangTV.in@SD">
     <display-name>Satsang TV (1080p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SATSANG/images/LOGO_HD/image.png" />
-  </channel>
-  <channel id="SatsangWebTV.in@SD">
-    <display-name>Satsang Web TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/40kNu1w.png" />
   </channel>
   <channel id="SaudiThaqafiyaTV.sa@SD">
     <display-name>Saudi Thaqafiya TV (1080p)</display-name>
@@ -34736,14 +34712,6 @@
     <display-name>Shabakeh 7</display-name>
     <icon src="https://i.imgur.com/oHmh5Jb.png" />
   </channel>
-  <channel id="ShaheedanLive.in@SD">
-    <display-name>Shaheedan Live (576p)</display-name>
-    <icon src="https://papaji.freetvindia.com/media/Shaheedan_Live.png" />
-  </channel>
-  <channel id="ShaheedanShahib.in@SD">
-    <display-name>Shaheedan Shahib (576p)</display-name>
-    <icon src="https://papaji.freetvindia.com/media/channels/Shaheed_Baba_Deep_Singh.png" />
-  </channel>
   <channel id="ShakthiTV.lk@SD">
     <display-name>Shakthi TV (576p)</display-name>
     <icon src="https://i.imgur.com/RX6IwK8.png" />
@@ -34873,7 +34841,7 @@
     <icon src="https://i.imgur.com/p0QzCFs.png" />
   </channel>
   <channel id="ShekinahTV.in@SD">
-    <display-name>Shekinah TV (1080p)</display-name>
+    <display-name>Shekinah TV (576p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Shekinah.png" />
   </channel>
   <channel id="ShelanuTV.il@SD">
@@ -34911,10 +34879,6 @@
   <channel id="ShiftTV.hr@SD">
     <display-name>Shift TV (1080p)</display-name>
     <icon src="https://i.imgur.com/mudXVT8.png" />
-  </channel>
-  <channel id="ShikshaTV.in@SD">
-    <display-name>Shiksha TV (720p)</display-name>
-    <icon src="https://play-lh.googleusercontent.com/1ibQhkMCsnXaI9LOiZH-Iyw8rM8CMVJEZAlbFphWuZApSPIp-eZsjltDlN6rqJzIonQ" />
   </channel>
   <channel id="Shinchan.us@SD">
     <display-name>Shin-chan (720p)</display-name>
@@ -35080,10 +35044,6 @@
     <display-name>Sigma TV (576p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/DXKx102.png" />
   </channel>
-  <channel id="SikhRatnavali.in@SD">
-    <display-name>Sikh Ratnavali (1080p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/channel/9b43911f42d41a830545872837ac58a2.png" />
-  </channel>
   <channel id="SikhSpiritualCentreRexdale.ca@SD">
     <display-name>Sikh Spiritual Centre Rexdale (720p)</display-name>
     <icon src="https://i.imgur.com/YKXoIsr.png" />
@@ -35191,10 +35151,6 @@
   <channel id="Sitel.mk@SD">
     <display-name>Sitel (480p)</display-name>
     <icon src="https://i.imgur.com/pdobwKt.png" />
-  </channel>
-  <channel id="SITI24x7.in@SD">
-    <display-name>SITI 24x7 (1080p)</display-name>
-    <icon src="https://yt3.googleusercontent.com/cSsxzVa-2j7DQ7ZLaRSS5oV4RVtkfiwIZoccMKSyitWXf5g1UyYcwavRI2rr-9JaBO52e_6T=s176-c-k-c0x00ffffff-no-rj-mo" />
   </channel>
   <channel id="SiTV.do@SD">
     <display-name>SiTV (1080p) [Not 24/7]</display-name>
@@ -35408,8 +35364,12 @@
     <display-name>Sky Sports F1 (720p)</display-name>
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" />
   </channel>
+  <channel id="SkySportsNews.ie@SD">
+    <display-name>Sky Sports News (Ireland) (720p)</display-name>
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" />
+  </channel>
   <channel id="SkySportsNews.uk@SD">
-    <display-name>Sky Sports News (576p)</display-name>
+    <display-name>Sky Sports News (United Kingdom) (576p)</display-name>
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" />
   </channel>
   <channel id="SkySportsNFL.uk@SD">
@@ -35760,25 +35720,9 @@
     <display-name>Sony One Hits Comedie (1080p)</display-name>
     <icon src="https://i.imgur.com/8sHuxxS.png" />
   </channel>
-  <channel id="SonyPal.in@SD">
-    <display-name>Sony Pal (576p)</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s157973_ld_h15_aa.png?lock=720x540" />
-  </channel>
-  <channel id="SonySportsTen2.in@SD">
-    <display-name>Sony Sports Ten 2 (1080p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" />
-  </channel>
   <channel id="SonySportsTen3Hindi.in@SD">
     <display-name>Sony Sports Ten 3 Hindi (1080p)</display-name>
     <icon src="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" />
-  </channel>
-  <channel id="SonyWah.in@SD">
-    <display-name>Sony Wah (576p)</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s157974_ld_h15_aa.png?lock=720x540" />
-  </channel>
-  <channel id="SonyYay.in@SD">
-    <display-name>Sony Yay! (1080p)</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" />
   </channel>
   <channel id="SoonaTV.co@SD">
     <display-name>Soona TV</display-name>
@@ -36500,14 +36444,6 @@
     <display-name>Star TV (Turkiye) (720p)</display-name>
     <icon src="https://i.imgur.com/9O3DHRB.png" />
   </channel>
-  <channel id="StarUtsav.in@SD">
-    <display-name>Star Utsav (576p)</display-name>
-    <icon src="https://i.imgur.com/H1jhHDl.png" />
-  </channel>
-  <channel id="StarUtsavMovies.in@SD">
-    <display-name>Star Utsav Movies (576p)</display-name>
-    <icon src="https://i.imgur.com/k5QHfH2.png" />
-  </channel>
   <channel id="StarVijay.in@UK">
     <display-name>Star Vijay UK (396p)</display-name>
     <icon src="https://i.imgur.com/dZtJHAe.png" />
@@ -36544,10 +36480,6 @@
     <display-name>Stara TV Parahyangan (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" />
   </channel>
-  <channel id="Starnet.in@SD">
-    <display-name>Starnet (480p)</display-name>
-    <icon src="https://i.imgur.com/J3jB7Kr.png" />
-  </channel>
   <channel id="StarPlus.uk@SD">
     <display-name>StarPlus (576p)</display-name>
     <icon src="https://i.imgur.com/xWxNy3L.png" />
@@ -36563,10 +36495,6 @@
   <channel id="StartTriumf.ru@SD">
     <display-name>Start Triumf (1080p)</display-name>
     <icon src="https://i.imgur.com/L9jTieL.png" />
-  </channel>
-  <channel id="StartTV.gr@SD">
-    <display-name>Start TV (480p)</display-name>
-    <icon src="https://i.ibb.co/4PrPG5j/Start-TV-Corfu-Radio-100-1-www-startmedia-gr-1.jpg" />
   </channel>
   <channel id="STARTWorld.ru@SD">
     <display-name>START World (576p)</display-name>
@@ -37311,14 +37239,6 @@
   <channel id="SwastikStories.in@SD">
     <display-name>Swastik Stories (1080p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png" />
-  </channel>
-  <channel id="SwastikTV.in@SD">
-    <display-name>Swastik TV (720p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/swastiktv.png" />
-  </channel>
-  <channel id="SwatantraTV.in@SD">
-    <display-name>Swatantra TV (1080p)</display-name>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png" />
   </channel>
   <channel id="SwerveCombat.us@SD">
     <display-name>Swerve Combat (1080p)</display-name>
@@ -39620,6 +39540,10 @@
     <display-name>TL Estrella (1080p)</display-name>
     <icon src="" />
   </channel>
+  <channel id="TLPlus.sv@HD">
+    <display-name>TL+ (1080p)</display-name>
+    <icon src="https://tlmas.elektamedia.com/assets/imgs/logo.png" />
+  </channel>
   <channel id="TlaxcalaTV.mx@SD">
     <display-name>Tlaxcala TV (360p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/5vaEhfy.png" />
@@ -39947,6 +39871,10 @@
   <channel id="Tooku.ru@SD">
     <display-name>Tooku (1080p)</display-name>
     <icon src="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" />
+  </channel>
+  <channel id="ToonTime.us@SD">
+    <display-name>Toon Time (576p)</display-name>
+    <icon src="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" />
   </channel>
   <channel id="ToonamiAftermath.us@East">
     <display-name>Toonami Aftermath (480p)</display-name>
@@ -40712,6 +40640,10 @@
     <display-name>TUTV (1080p)</display-name>
     <icon src="https://i.imgur.com/At0BPeA.png" />
   </channel>
+  <channel id="TV1.bg@SD">
+    <display-name>TV 1 (Bulgaria) (720p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/YLDp5u3.png" />
+  </channel>
   <channel id="TV1.lt@SD">
     <display-name>TV1 (Lithuania) (1080p)</display-name>
     <icon src="https://i.imgur.com/KLWDcFy.png" />
@@ -40729,7 +40661,7 @@
     <icon src="https://i.imgur.com/nQNOHJx.png" />
   </channel>
   <channel id="TV1.tr@SD">
-    <display-name>TV 1 (720p)</display-name>
+    <display-name>TV 1 (Turkiye) (720p)</display-name>
     <icon src="https://i.imgur.com/8CtrYVb.png" />
   </channel>
   <channel id="TV1KG.kg@SD">
@@ -40923,6 +40855,10 @@
   <channel id="TV7Colmar.fr@SD">
     <display-name>TV7 Colmar (576p)</display-name>
     <icon src="https://i.imgur.com/kSdGi43.png" />
+  </channel>
+  <channel id="TV7Kharkiv.ua@SD">
+    <display-name>TV7 Kharkiv (576p)</display-name>
+    <icon src="https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png" />
   </channel>
   <channel id="TV7National.in@SD">
     <display-name>TV7 National (1080p)</display-name>
@@ -42127,6 +42063,10 @@
   <channel id="TVShowOruro.bo@SD">
     <display-name>TV Show Oruro (720p)</display-name>
     <icon src="https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png" />
+  </channel>
+  <channel id="TVShumen.bg@SD">
+    <display-name>TV Shumen</display-name>
+    <icon src="" />
   </channel>
   <channel id="TVSimCachoeiro.br@SD">
     <display-name>TV Sim Cachoeiro (720p)</display-name>
@@ -43976,6 +43916,10 @@
     <display-name>Vanitha TV (576p)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Vanitha.png" />
   </channel>
+  <channel id="VantageBase.ee@SD">
+    <display-name>Vantage Base (720p)</display-name>
+    <icon src="https://vantagetv.eu/vantage_base.png" />
+  </channel>
   <channel id="VantageClassic.ee@HD">
     <display-name>Vantage Classic (720p)</display-name>
     <icon src="https://vantagetv.ee/vantage_classic.png" />
@@ -44920,10 +44864,6 @@
     <display-name>VTM (360p)</display-name>
     <icon src="https://i.imgur.com/N3nwyDd.png" />
   </channel>
-  <channel id="VTU.in@SD">
-    <display-name>VTU (1080p)</display-name>
-    <icon src="https://i.imgur.com/zMwZRGJ.png" />
-  </channel>
   <channel id="VTV1.vn@HD">
     <display-name>VTV1 HD (720p)</display-name>
     <icon src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png" />
@@ -45308,17 +45248,21 @@
     <display-name>Wedding TV</display-name>
     <icon src="https://i.imgur.com/dFCrfbk.png" />
   </channel>
-  <channel id="WedoBigStories.ch@SD">
-    <display-name>Wedo Big Stories (1080p)</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png" />
-  </channel>
-  <channel id="WedoTVAmor.ch@SD">
-    <display-name>Wedo TV Amor (1080p)</display-name>
+  <channel id="wedotvAmor.ch@INT">
+    <display-name>wedotv Amor (1080p)</display-name>
     <icon src="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" />
   </channel>
-  <channel id="wedotvAuta.pl@FAST">
-    <display-name>wedotv Auta (480p)</display-name>
-    <icon src="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg" />
+  <channel id="wedotvBigStories.ch@INT">
+    <display-name>wedotv Big Stories (1080p)</display-name>
+    <icon src="https://i.imgur.com/6uB2U0y.png" />
+  </channel>
+  <channel id="wedotvCars.ch@INT">
+    <display-name>wedotv Cars (720p)</display-name>
+    <icon src="https://i.imgur.com/tzLxfjw.png" />
+  </channel>
+  <channel id="wedotvMovies.ch@UK">
+    <display-name>wedotv Movies UK (1080p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/GYw6dpI.png" />
   </channel>
   <channel id="WeedsNurseJackie.us@SD">
     <display-name>Weeds & Nurse Jackie (720p)</display-name>
@@ -45529,7 +45473,7 @@
     <icon src="https://i.imgur.com/me622pa.png" />
   </channel>
   <channel id="WorkpointTV.th@SD">
-    <display-name>Workpoint TV (576p)</display-name>
+    <display-name>Workpoint TV (1080p)</display-name>
     <icon src="https://i.imgur.com/zq6Xshf.png" />
   </channel>
   <channel id="WorldBilliards.pl@SD">
@@ -46124,10 +46068,6 @@
     <display-name>Zee Action (576p)</display-name>
     <icon src="https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540" />
   </channel>
-  <channel id="ZeeBangla.in@SD">
-    <display-name>Zee Bangla (1080p)</display-name>
-    <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA_HD/images/LOGO_HD/LOGO_HD_image.png" />
-  </channel>
   <channel id="ZeeBangla.in@HD">
     <display-name>Zee Bangla HD (720p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" />
@@ -46216,16 +46156,8 @@
     <display-name>Zee South Flix (1080p)</display-name>
     <icon src="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png" />
   </channel>
-  <channel id="ZeeTamil.in@SD">
-    <display-name>Zee Tamil (576p) [Geo-blocked]</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG0022S29Y.png?lock=720x540" />
-  </channel>
-  <channel id="ZeeTamil.in@HD">
-    <display-name>Zee Tamil HD (720p)</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG00233WCL.png?lock=720x540" />
-  </channel>
   <channel id="ZeeTelugu.in@HD">
-    <display-name>Zee Telugu HD (720p)</display-name>
+    <display-name>Zee Telugu HD (576p)</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png" />
   </channel>
   <channel id="ZeeTeluguNews.in@SD">
