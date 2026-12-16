@@ -2644,6 +2644,10 @@
     <display-name>America Paraguay (1080p)</display-name>
     <icon src="https://i.imgur.com/0COKxet.png" />
   </channel>
+  <channel id="AmericaSports.ar@SD">
+    <display-name>America Sports (1080p)</display-name>
+    <icon src="https://i.imgur.com/GOQ9zOI.png" />
+  </channel>
   <channel id="AmericaTelevision.pe@SD">
     <display-name>America Television (1080p)</display-name>
     <icon src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" />
@@ -2912,6 +2916,10 @@
     <display-name>ANIMAL KINGDOM (720p)</display-name>
     <icon src="" />
   </channel>
+  <channel id="AnimalPlanet.br@HD">
+    <display-name>Animal Planet (Brazil) HD (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" />
+  </channel>
   <channel id="AnimalPlanet.bg@SD">
     <display-name>Animal Planet (Bulgaria)</display-name>
     <icon src="https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png" />
@@ -2926,6 +2934,10 @@
   </channel>
   <channel id="AnimalPlanet.us@East">
     <display-name>Animal Planet (United States) (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" />
+  </channel>
+  <channel id="AnimalPlanetEurope.uk@SD">
+    <display-name>Animal Planet Europe (540p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" />
   </channel>
   <channel id="AnimalPlanetLatinAmerica.us@HD">
@@ -4386,6 +4398,10 @@
   </channel>
   <channel id="BabyTV.uk@LatinAmerica">
     <display-name>BabyTV Latin America (1080p)</display-name>
+    <icon src="https://i.imgur.com/4BDJ5FT.png" />
+  </channel>
+  <channel id="BabyTV.uk@MENA">
+    <display-name>BabyTV MENA (720p)</display-name>
     <icon src="https://i.imgur.com/4BDJ5FT.png" />
   </channel>
   <channel id="BabyTV.uk@Turkiye">
@@ -5946,6 +5962,10 @@
   </channel>
   <channel id="Bolivision.bo@LaPaz">
     <display-name>Bolivision (1080p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" />
+  </channel>
+  <channel id="Bolivision.bo@SantaCruz">
+    <display-name>Bolivision Santa Cruz (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" />
   </channel>
   <channel id="Bollygold.in@HD">
@@ -9380,6 +9400,10 @@
     <display-name>Cine+ Classic (1080p)</display-name>
     <icon src="https://i.imgur.com/y2zeLS3.jpeg" />
   </channel>
+  <channel id="CineAr.ar@SD">
+    <display-name>Cine.Ar (1080p)</display-name>
+    <icon src="https://i.imgur.com/Iozv4tT.png" />
+  </channel>
   <channel id="cinebox.bg@SD">
     <display-name>cine.box</display-name>
     <icon src="" />
@@ -12164,6 +12188,18 @@
     <display-name>DMAX (Turkiye) (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" />
   </channel>
+  <channel id="DMAX.uk@UK">
+    <display-name>DMAX (United Kingdom) (576p)</display-name>
+    <icon src="https://i.imgur.com/CDsoyjN.png" />
+  </channel>
+  <channel id="DMC.eg@SD">
+    <display-name>DMC (720p)</display-name>
+    <icon src="https://i.imgur.com/iy70Xxr.png" />
+  </channel>
+  <channel id="DMCDrama.eg@SD">
+    <display-name>DMC Drama (720p)</display-name>
+    <icon src="https://i.imgur.com/OOXylJI.png" />
+  </channel>
   <channel id="DMF.de@SD">
     <display-name>DMF (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/sJaBU7X.jpeg" />
@@ -12979,6 +13015,10 @@
   <channel id="ElGourmet.ar@South">
     <display-name>El Gourmet South (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" />
+  </channel>
+  <channel id="ElHayatTV.dz@SD">
+    <display-name>El Hayat TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/C0s1I8w.png" />
   </channel>
   <channel id="ElMueble.es@SD">
     <display-name>El Mueble (720p)</display-name>
@@ -15274,7 +15314,7 @@
   </channel>
   <channel id="FreeTVMoviesFeelGood.il@SD">
     <display-name>FreeTV Movies Feel Good</display-name>
-    <icon src="https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png" />
+    <icon src="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" />
   </channel>
   <channel id="FrequenceNovelas.fr@SD">
     <display-name>Frequence Novelas (1080p)</display-name>
@@ -27428,9 +27468,37 @@
     <display-name>OSN (1080p)</display-name>
     <icon src="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png" />
   </channel>
+  <channel id="OSNFamily.ae@SD">
+    <display-name>OSN Family (1080p)</display-name>
+    <icon src="https://i.imgur.com/UHKrdBL.png" />
+  </channel>
+  <channel id="OSNMezze.ae@SD">
+    <display-name>OSN Mezze (1080p)</display-name>
+    <icon src="https://i.imgur.com/BGypWYj.png" />
+  </channel>
   <channel id="OSNMoviesAction.ae@SD">
     <display-name>OSN Movies Action (1080p)</display-name>
     <icon src="https://i.imgur.com/uOzyKup.png" />
+  </channel>
+  <channel id="OSNMoviesHollywood.ae@SD">
+    <display-name>OSN Movies Hollywood (1080p)</display-name>
+    <icon src="https://i.imgur.com/ygywH3O.png" />
+  </channel>
+  <channel id="OSNSeriesPrime.ae@SD">
+    <display-name>OSN Series Prime (1080p)</display-name>
+    <icon src="https://i.imgur.com/5UO3QHi.png" />
+  </channel>
+  <channel id="OSNShowcase.ae@SD">
+    <display-name>OSN Showcase (720p)</display-name>
+    <icon src="https://i.imgur.com/o43yDem.png" />
+  </channel>
+  <channel id="OSNYahala.ae@SD">
+    <display-name>OSN Yahala (1080p)</display-name>
+    <icon src="https://i.imgur.com/FHyYEDC.png" />
+  </channel>
+  <channel id="OSNYahalaBilArabi.ae@SD">
+    <display-name>OSN Yahala Bil Arabi (1080p)</display-name>
+    <icon src="https://i.imgur.com/963jtZb.png" />
   </channel>
   <channel id="OsornoTV.cl@SD">
     <display-name>Osorno TV (1080p)</display-name>
@@ -36108,6 +36176,10 @@
     <display-name>SRK TV (1080p)</display-name>
     <icon src="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg" />
   </channel>
+  <channel id="SSBCTV.ss@SD">
+    <display-name>SSBC TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/QpWjbMq.png" />
+  </channel>
   <channel id="StLuciePublicSchools.us@SD">
     <display-name>St Lucie Public Schools</display-name>
     <icon src="https://i.imgur.com/wnB0fWG.png" />
@@ -36689,7 +36761,7 @@
     <icon src="https://i.imgur.com/kBlGH1K.png" />
   </channel>
   <channel id="SudanTV.sd@SD">
-    <display-name>Sudan TV (360p)</display-name>
+    <display-name>Sudan TV (576p)</display-name>
     <icon src="https://i.imgur.com/XUPAYAA.png" />
   </channel>
   <channel id="SudarshanNews.in@SD">
@@ -37476,6 +37548,10 @@
     <display-name>Tayari West TV (1080p)</display-name>
     <icon src="https://i.imgur.com/tbnOtUZ.jpeg" />
   </channel>
+  <channel id="TaybaTV.sd@SD">
+    <display-name>Tayba TV (576p)</display-name>
+    <icon src="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" />
+  </channel>
   <channel id="TBC1.tz@SD">
     <display-name>TBC1</display-name>
     <icon src="https://i.imgur.com/OmiVZ1u.png" />
@@ -37575,6 +37651,10 @@
   <channel id="TCMLatinAmerica.us@South">
     <display-name>TCM Latin America South (1080p)</display-name>
     <icon src="https://i.imgur.com/QpDkrmT.png" />
+  </channel>
+  <channel id="TCMMiddleEast.us@SD">
+    <display-name>TCM Middle East (1080p)</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" />
   </channel>
   <channel id="TCT.us@SD">
     <display-name>TCT (1080p)</display-name>
@@ -38049,7 +38129,7 @@
     <icon src="https://i.imgur.com/071JRrb.png" />
   </channel>
   <channel id="Telefe.ar@SD">
-    <display-name>Telefe (1080p)</display-name>
+    <display-name>Telefe (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" />
   </channel>
   <channel id="TelefeBuenosAires.ar@SD">
@@ -38980,6 +39060,10 @@
     <display-name>The Explorers (1080p)</display-name>
     <icon src="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" />
   </channel>
+  <channel id="TheFilipinoChannelMiddleEast.us@SD">
+    <display-name>The Filipino Channel Middle East (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" />
+  </channel>
   <channel id="TheFirstTV.us@SD">
     <display-name>The First TV (1080p)</display-name>
     <icon src="https://i.imgur.com/rOSlp93.png" />
@@ -39771,10 +39855,6 @@
   <channel id="Tooncast.us@Brazil">
     <display-name>Tooncast Brazil (720p)</display-name>
     <icon src="https://i.imgur.com/3yXRbQy.png" />
-  </channel>
-  <channel id="TooncastBrasil.br@SD">
-    <display-name>Tooncast Brasil (480p)</display-name>
-    <icon src="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" />
   </channel>
   <channel id="ToonGoggles.us@SD">
     <display-name>ToonGoggles (720p)</display-name>
@@ -41271,6 +41351,10 @@
   <channel id="TVERA.mk@SD">
     <display-name>TV ERA [Geo-blocked]</display-name>
     <icon src="https://i.imgur.com/ds0uf7A.png" />
+  </channel>
+  <channel id="TVEscola.br@SD">
+    <display-name>TV Escola (720p)</display-name>
+    <icon src="https://i.imgur.com/OF6aGQj.png" />
   </channel>
   <channel id="TVEstrella.hn@SD">
     <display-name>TV Estrella (720p)</display-name>
@@ -43600,6 +43684,14 @@
     <display-name>Uranio TV (720p)</display-name>
     <icon src="https://i.imgur.com/EeNpfIr.png" />
   </channel>
+  <channel id="UrbanDocs.br@SD">
+    <display-name>Urban Docs (720p)</display-name>
+    <icon src="https://i.imgur.com/hOSHO1T.png" />
+  </channel>
+  <channel id="UrbanKids.br@SD">
+    <display-name>Urban Kids (720p)</display-name>
+    <icon src="https://i.imgur.com/bDIeiIH.png" />
+  </channel>
   <channel id="UrbanMix.ar@SD">
     <display-name>Urban Mix (720p)</display-name>
     <icon src="https://tvomix.com/Logos/Urbanmix.png" />
@@ -44545,7 +44637,7 @@
     <icon src="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" />
   </channel>
   <channel id="Volver.ar@SD">
-    <display-name>Volver (576p)</display-name>
+    <display-name>Volver (1080p)</display-name>
     <icon src="https://i.imgur.com/PYvSZMb.png" />
   </channel>
   <channel id="VosTV.bo@SD">
