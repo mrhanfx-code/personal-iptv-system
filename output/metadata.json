@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T05:22:02.685074",
-  "total_entries": 11496,
+  "generated_at": "2026-12-27T05:08:55.927199",
+  "total_entries": 11520,
   "entries": [
     {
       "url": "https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8",
@@ -93,18 +93,6 @@
       "tvg_id": "1TwenteTV.nl@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/ftiuNK3.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
-      "title": "2GB (1080p)",
-      "duration": -1,
-      "tvg_id": "2GB.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -321,18 +309,6 @@
       "tvg_id": "3ABNTVUganda.ug@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/mml9lI2.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-      "title": "3AW (1080p)",
-      "duration": -1,
-      "tvg_id": "3AW.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/Z4MdB0S.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -741,18 +717,6 @@
       "tvg_id": "5tv.ar@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/mSn7ACs.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
-      "title": "6PR (1080p)",
-      "duration": -1,
-      "tvg_id": "6PR.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/Q9iCxg1.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -1197,18 +1161,6 @@
       "tvg_id": "9XM.in@SD",
       "tvg_name": null,
       "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8",
-      "title": "10 Bold (1080p)",
-      "duration": -1,
-      "tvg_id": "10Bold.au@Sydney",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/2xglh33.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -5787,6 +5739,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8",
+      "title": "Al Insen TV (576p)",
+      "duration": -1,
+      "tvg_id": "AlInsenTV.tn@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/Hkdwoe8.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
       "title": "Al Iraqia (1080p)",
       "duration": -1,
@@ -7891,6 +7855,18 @@
       "title": "AMC Europe Poland (720p)",
       "duration": -1,
       "tvg_id": "AMCEurope.uk@Poland",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8",
+      "title": "AMC Europe Romania (576i)",
+      "duration": -1,
+      "tvg_id": "AMCEurope.uk@Romania",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "group_title": "Live TV",
@@ -10243,6 +10219,18 @@
       "title": "ARD-alpha (720p)",
       "duration": -1,
       "tvg_id": "ARDalpha.de@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
+      "title": "ARD-alpha HD (576p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "ARDalpha.de@HD",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
       "group_title": "Live TV",
@@ -13263,6 +13251,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8",
+      "title": "BabyTV (576p)",
+      "duration": -1,
+      "tvg_id": "BabyTV.uk@UK",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/4BDJ5FT.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://38.44.109.41:8003/play/a0eh",
       "title": "BabyTV Latin America (1080p)",
       "duration": -1,
@@ -13569,6 +13569,18 @@
       "tvg_id": "BalatonTV.hu@SD",
       "tvg_name": null,
       "tvg_logo": "https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8",
+      "title": "Balcan Music TV (576i)",
+      "duration": -1,
+      "tvg_id": "BalcanMusicTV.ro@HD",
+      "tvg_name": null,
+      "tvg_logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -14203,6 +14215,18 @@
       "title": "BBC Earth Middle East (720p)",
       "duration": -1,
       "tvg_id": "BBCEarth.uk@MiddleEast",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm",
+      "title": "BBC Earth Romania (576i)",
+      "duration": -1,
+      "tvg_id": "BBCEarth.uk@Romania",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
       "group_title": "Live TV",
@@ -24603,6 +24627,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8",
+      "title": "Cartoonito MENA Turkiye (1080p)",
+      "duration": -1,
+      "tvg_id": "CartoonitoMENA.uk@Turkiye",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8",
       "title": "Cartoonito Western Europe Norway (720p)",
       "duration": -1,
@@ -27879,6 +27915,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8",
+      "title": "Christmas Magic (720p)",
+      "duration": -1,
+      "tvg_id": "ChristmasMagic.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8",
       "title": "Chroma TV (480p)",
       "duration": -1,
@@ -30919,6 +30967,18 @@
       "title": "Comedy Central (Italy) (720p)",
       "duration": -1,
       "tvg_id": "ComedyCentral.it@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8",
+      "title": "Comedy Central (Poland) (720p)",
+      "duration": -1,
+      "tvg_id": "ComedyCentral.pl@SD",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "group_title": "Live TV",
@@ -35619,6 +35679,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8",
+      "title": "Discovery Channel (Romania) (576i)",
+      "duration": -1,
+      "tvg_id": "DiscoveryChannel.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8",
       "title": "Discovery Channel (United Kingdom) (720p)",
       "duration": -1,
@@ -36321,6 +36393,18 @@
       "tvg_id": "DitisHelmond.nl@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/fGAaBAs.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8",
+      "title": "Diva SD (576i)",
+      "duration": -1,
+      "tvg_id": "Diva.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/bgBZgW0.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -37653,42 +37737,6 @@
       "tvg_id": "DTV.pe@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/OSvegAq.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "title": "DTV Den Bosch (1080p)",
-      "duration": -1,
-      "tvg_id": "DTVDenBosch.nl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/aFBNbsy.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "title": "DTV Maashorst (1080p)",
-      "duration": -1,
-      "tvg_id": "DTVMaashorst.nl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/5WaCCAC.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "title": "DTV Oss & Bernheze (1080p)",
-      "duration": -1,
-      "tvg_id": "DTVOssBernheze.nl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/JL1f9Tx.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -39423,8 +39471,8 @@
       "geo_blocked": false
     },
     {
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-      "title": "El Watania 2 (1080p)",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+      "title": "El Watania 2 (1080i)",
       "duration": -1,
       "tvg_id": "ElWatania2.tn@SD",
       "tvg_name": null,
@@ -41847,18 +41895,6 @@
       "geo_blocked": false
     },
     {
-      "url": "http://57.128.210.196:8080/264/index.m3u8",
-      "title": "Eurosport 1 Polska (1080p)",
-      "duration": -1,
-      "tvg_id": "Eurosport1Polska.pl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
       "title": "Eurosport 2 (1080p)",
       "duration": -1,
@@ -41985,18 +42021,6 @@
       "tvg_id": "Eurosport2.fr@UK",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/f56dHgR.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "http://57.128.210.196:8080/263/index.m3u8",
-      "title": "Eurosport 2 Polska (1080p)",
-      "duration": -1,
-      "tvg_id": "Eurosport2Polska.pl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -45788,7 +45812,7 @@
       "duration": -1,
       "tvg_id": "Freeform.us@West",
       "tvg_name": null,
-      "tvg_logo": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -48003,6 +48027,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8",
+      "title": "GOD TV (1080p)",
+      "duration": -1,
+      "tvg_id": "GODTV.uk@UKEurope",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/hW4g2oe.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
       "title": "GOD TV Asia (576p)",
       "duration": -1,
@@ -49012,7 +49048,7 @@
     },
     {
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
-      "title": "Guangdong Satellite TV",
+      "title": "Guangdong Satellite TV [Not 24/7]",
       "duration": -1,
       "tvg_id": "GuangdongSatelliteTV.cn@SD",
       "tvg_name": null,
@@ -49528,7 +49564,7 @@
     },
     {
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
-      "title": "Hakka TV",
+      "title": "Hakka TV [Not 24/7]",
       "duration": -1,
       "tvg_id": "HakkaTV.tw@SD",
       "tvg_name": null,
@@ -50085,6 +50121,18 @@
       "tvg_id": "HBO2CentralEurope.hu@HD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/JiWBsLQ.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8",
+      "title": "HBO 2 Latin America (720p)",
+      "duration": -1,
+      "tvg_id": "HBO2LatinAmerica.us@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -54099,6 +54147,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
+      "title": "IMAMHUSSEINTV1 (1080p)",
+      "duration": -1,
+      "tvg_id": "IMAMHUSSEINTV1.ir@HD",
+      "tvg_name": null,
+      "tvg_logo": "https://live.imamhussein.tv/streamassest/images/1.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8",
       "title": "Iman TV (480p)",
       "duration": -1,
@@ -56696,7 +56756,7 @@
       "duration": -1,
       "tvg_id": "JewishLifeTelevision.us@SD",
       "tvg_name": null,
-      "tvg_logo": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
+      "tvg_logo": "https://i.imgur.com/0eFt69c.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -59343,6 +59403,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8",
+      "title": "KICC TV (1080p)",
+      "duration": -1,
+      "tvg_id": "KICCTV.uk@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/4kU1VNx.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
       "title": "Kidoodle.TV (1080p)",
       "duration": -1,
@@ -60297,6 +60369,18 @@
       "tvg_id": "KosTV.gr@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/bdJnQ1W.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
+      "title": "Koza TV",
+      "duration": -1,
+      "tvg_id": "KozaTV.tr@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/jeFTUGp.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -70335,18 +70419,6 @@
       "geo_blocked": false
     },
     {
-      "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
-      "title": "Monumental TV (1080p)",
-      "duration": -1,
-      "tvg_id": "MonumentalTV.py@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/kEcOYML.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://cdn.pishow.tv/ott/live/1121/master.m3u8",
       "title": "Moon TV (576p)",
       "duration": -1,
@@ -71431,6 +71503,18 @@
       "title": "MTV (Japan)",
       "duration": -1,
       "tvg_id": "MTV.jp@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8",
+      "title": "MTV (Poland) (1080p)",
+      "duration": -1,
+      "tvg_id": "MTV.pl@SD",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "group_title": "Live TV",
@@ -75183,6 +75267,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8",
+      "title": "Nessma El Jadida (720p)",
+      "duration": -1,
+      "tvg_id": "NessmaElJadida.tn@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/66CJtdz.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://80.79.6.221:25461/smash/public/22",
       "title": "NET [Geo-blocked]",
       "duration": -1,
@@ -75837,6 +75933,42 @@
       "tvg_id": "News24MPChhattisgarh.in@SD",
       "tvg_name": null,
       "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
+      "title": "News24 Online Livestream 1 (540p) [Not 24/7]",
+      "duration": -1,
+      "tvg_id": "News24OnlineLivestream1.au@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/yRni2rT.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
+      "title": "News24 Online Livestream 2 (540p) [Not 24/7]",
+      "duration": -1,
+      "tvg_id": "News24OnlineLivestream2.au@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/yRni2rT.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
+      "title": "News24 Online Livestream 3 (540p) [Not 24/7]",
+      "duration": -1,
+      "tvg_id": "News24OnlineLivestream3.au@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/yRni2rT.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -76515,7 +76647,7 @@
       "geo_blocked": false
     },
     {
-      "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
+      "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
       "title": "NHL AntenaPlay (576p) [Not 24/7]",
       "duration": -1,
       "tvg_id": "NHLAntenaPlay.ro@SD",
@@ -77379,18 +77511,6 @@
       "geo_blocked": false
     },
     {
-      "url": "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8",
-      "title": "Nicktoons Scandinavia (576p)",
-      "duration": -1,
-      "tvg_id": "NicktoonsScandinavia.nl@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8",
       "title": "NicoyaTV (720p) [Not 24/7]",
       "duration": -1,
@@ -77565,18 +77685,6 @@
       "tvg_id": "NinjaKidzTV.us@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/7EngqUi.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
-      "title": "Nippon TV",
-      "duration": -1,
-      "tvg_id": "NipponTV.jp@JOAXDTV",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/IxD8V5X.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -81189,6 +81297,18 @@
       "tvg_id": "One31.th@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/HXFNbuc.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
+      "title": "One (Germany) HD (360p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "One.de@HD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -89463,19 +89583,7 @@
       "geo_blocked": false
     },
     {
-      "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=",
-      "title": "Polsat Film HD",
-      "duration": -1,
-      "tvg_id": "PolsatFilm.pl@HD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/wGH6shZ.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697",
       "title": "Polsat Games HD (1080p)",
       "duration": -1,
       "tvg_id": "PolsatGames.pl@HD",
@@ -94179,6 +94287,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://radioticino.com/tv.m3u8",
+      "title": "Radio Ticino Channel (1080p)",
+      "duration": -1,
+      "tvg_id": "RadioTicinoChannel.ch@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/aY715xZ.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
       "title": "Radio Tropical (480p) [Not 24/7]",
       "duration": -1,
@@ -94593,6 +94713,18 @@
       "tvg_id": "RadostMoya.ru@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/B5FA62o.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://hls.radyogunes.com/live-video/visual.m3u8",
+      "title": "Radyo Gunes (360p)",
+      "duration": -1,
+      "tvg_id": "RadyoGunes.tr@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -95696,7 +95828,7 @@
       "duration": -1,
       "tvg_id": "RealAmericasVoice.us@SD",
       "tvg_name": null,
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
+      "tvg_logo": "https://i.imgur.com/C4w0eYC.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -95708,7 +95840,7 @@
       "duration": -1,
       "tvg_id": "RealAmericasVoice.us@KPVMLD",
       "tvg_name": null,
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
+      "tvg_logo": "https://i.imgur.com/C4w0eYC.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -96381,6 +96513,18 @@
       "tvg_id": "RedeRC.br@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/y9dqo3f.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
+      "title": "REDE SBC",
+      "duration": -1,
+      "tvg_id": "REDESBC.br@HD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -105195,18 +105339,6 @@
       "geo_blocked": false
     },
     {
-      "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8",
-      "title": "Sky Kids (720p)",
-      "duration": -1,
-      "tvg_id": "SkyKids.uk@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
       "title": "Sky News",
       "duration": -1,
@@ -105261,42 +105393,6 @@
       "tvg_id": "SkyNewsArabiaVertical.ae@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/FjtzQQs.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
-      "title": "Sky News Extra 1 (540p) [Not 24/7]",
-      "duration": -1,
-      "tvg_id": "SkyNewsExtra1.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/ZsPb8nL.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
-      "title": "Sky News Extra 2 (540p) [Not 24/7]",
-      "duration": -1,
-      "tvg_id": "SkyNewsExtra2.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/ZsPb8nL.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
-      "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
-      "title": "Sky News Extra 3 (540p) [Not 24/7]",
-      "duration": -1,
-      "tvg_id": "SkyNewsExtra3.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/ZsPb8nL.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -107643,6 +107739,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8",
+      "title": "Sport 1 (Ukraine) (576p)",
+      "duration": -1,
+      "tvg_id": "Sport1.ua@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/Zjb8awW.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://88.212.15.50/live/test_sport_2/playlist.m3u8",
       "title": "Sport2",
       "duration": -1,
@@ -108027,12 +108135,36 @@
       "geo_blocked": false
     },
     {
+      "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8",
+      "title": "SR Fernsehen HD (576p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "SRFernsehen.de@HD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8",
       "title": "SRC TV (720p)",
       "duration": -1,
       "tvg_id": "SRCTV.nl@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/VSSbjrM.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd",
+      "title": "SRF 1 (576p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "SRF1.ch@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/xgml2Pl.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -108057,6 +108189,18 @@
       "tvg_id": "SRFinfo.ch@SD",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd",
+      "title": "SRF zwei (576p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "SRFzwei.ch@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/887SKjm.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -111343,6 +111487,18 @@
       "title": "SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]",
       "duration": -1,
       "tvg_id": "SWRFernsehenRheinlandPfalz.de@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8",
+      "title": "SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]",
+      "duration": -1,
+      "tvg_id": "SWRFernsehenRheinlandPfalz.de@HD",
       "tvg_name": null,
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
       "group_title": "Live TV",
@@ -118611,18 +118767,6 @@
       "geo_blocked": false
     },
     {
-      "url": "https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8",
-      "title": "TNT International SD (480p)",
-      "duration": -1,
-      "tvg_id": "TNTInternational.ru@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/l0RGbRI.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://restreamer1.tnt.ba/hls/tntkids.m3u8",
       "title": "TNT Kids TV (288p)",
       "duration": -1,
@@ -118719,6 +118863,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8",
+      "title": "TNT Series Latin America Mexico (720p)",
+      "duration": -1,
+      "tvg_id": "TNTSeriesLatinAmerica.us@Mexico",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8",
       "title": "TNT Series Latin America South",
       "duration": -1,
@@ -118755,8 +118911,8 @@
       "geo_blocked": false
     },
     {
-      "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
-      "title": "TNT Sports Premium HD",
+      "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8",
+      "title": "TNT Sports Premium HD (1080p)",
       "duration": -1,
       "tvg_id": "TNTSportsPremium.cl@HD",
       "tvg_name": null,
@@ -119559,8 +119715,8 @@
       "geo_blocked": false
     },
     {
-      "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8",
-      "title": "Trace Christmas",
+      "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8",
+      "title": "Trace Christmas (1080p)",
       "duration": -1,
       "tvg_id": "TraceChristmas.fr@SD",
       "tvg_name": null,
@@ -119972,7 +120128,7 @@
       "duration": -1,
       "tvg_id": "TravelChannel.us@East",
       "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/RmHGeP1.png",
+      "tvg_logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -120855,8 +121011,8 @@
       "geo_blocked": false
     },
     {
-      "url": "https://live.wcetv.com/hls/master-ttvnews.m3u8",
-      "title": "TTV News",
+      "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
+      "title": "TTV News [Not 24/7]",
       "duration": -1,
       "tvg_id": "TTVNews.tw@SD",
       "tvg_name": null,
@@ -128715,18 +128871,6 @@
       "geo_blocked": false
     },
     {
-      "url": "https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8",
-      "title": "TVSN Beauty (1080p)",
-      "duration": -1,
-      "tvg_id": "TVSNBeauty.au@SD",
-      "tvg_name": null,
-      "tvg_logo": "https://i.imgur.com/lmoAFm3.png",
-      "group_title": "Live TV",
-      "quality": null,
-      "valid": true,
-      "geo_blocked": false
-    },
-    {
       "url": "https://live.streamtvt.pl/LiveAppStreamTVT/streams/853271271313930867905724.m3u8",
       "title": "TVT (Poland) (720p)",
       "duration": -1,
@@ -129633,6 +129777,18 @@
       "tvg_id": "Unikum.ru@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/kSJZjDL.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://streaming.onnethn.com/UNIMAS/index.m3u8",
+      "title": "UniMas Central (720p)",
+      "duration": -1,
+      "tvg_id": "UniMas.us@Central",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -130677,6 +130833,30 @@
       "tvg_id": "VSeries.se@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/IXWuXB0.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8",
+      "title": "V Sport Extra (1080p)",
+      "duration": -1,
+      "tvg_id": "VSportExtra.se@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/xwdHxtk.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8",
+      "title": "V Sport Football (720p)",
+      "duration": -1,
+      "tvg_id": "VSportFootball.se@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/8zupSOw.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -131979,6 +132159,18 @@
       "geo_blocked": false
     },
     {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8",
+      "title": "Viasat Explore (Romania) (576i)",
+      "duration": -1,
+      "tvg_id": "ViasatExplore.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8",
       "title": "Viasat Explore (Ukraine) (576p)",
       "duration": -1,
@@ -132033,6 +132225,18 @@
       "tvg_id": "ViasatHistory.hu@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/wRP9XA7.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8",
+      "title": "Viasat History (Romania) (576i)",
+      "duration": -1,
+      "tvg_id": "ViasatHistory.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -132153,6 +132357,18 @@
       "tvg_id": "ViasatNature.hu@SD",
       "tvg_name": null,
       "tvg_logo": "https://i.imgur.com/ousRqqD.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+      "title": "Viasat Nature (Romania) (576i)",
+      "duration": -1,
+      "tvg_id": "ViasatNature.ro@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -137091,12 +137307,36 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
+      "title": "Zee Alwan Egypt (576p)",
+      "duration": -1,
+      "tvg_id": "ZeeAlwan.ae@Egypt",
+      "tvg_name": null,
+      "tvg_logo": "https://i.imgur.com/OLuCox7.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
       "title": "Zee Bangla HD (720p)",
       "duration": -1,
       "tvg_id": "ZeeBangla.in@HD",
       "tvg_name": null,
       "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8",
+      "title": "Zee Bangla Sonar (576p)",
+      "duration": -1,
+      "tvg_id": "ZeeBanglaSonar.in@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -137121,6 +137361,18 @@
       "tvg_id": "ZeeBiharJharkhand.in@SD",
       "tvg_name": null,
       "tvg_logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8",
+      "title": "Zee Bollywood (576p)",
+      "duration": -1,
+      "tvg_id": "ZeeBollywood.in@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -137157,6 +137409,18 @@
       "tvg_id": "ZeeCinema.in@HD",
       "tvg_name": null,
       "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8",
+      "title": "Zee Classic (576p)",
+      "duration": -1,
+      "tvg_id": "ZeeClassic.in@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
@@ -137343,6 +137607,18 @@
       "geo_blocked": false
     },
     {
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8",
+      "title": "Zee Talkies (1080p)",
+      "duration": -1,
+      "tvg_id": "ZeeTalkies.in@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
       "title": "Zee Telugu HD (576p)",
       "duration": -1,
@@ -137361,6 +137637,18 @@
       "tvg_id": "ZeeTeluguNews.in@SD",
       "tvg_name": null,
       "tvg_logo": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
+      "group_title": "Live TV",
+      "quality": null,
+      "valid": true,
+      "geo_blocked": false
+    },
+    {
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8",
+      "title": "Zee TV (576p)",
+      "duration": -1,
+      "tvg_id": "ZeeTV.in@SD",
+      "tvg_name": null,
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
       "group_title": "Live TV",
       "quality": null,
       "valid": true,
